@@ -56,7 +56,13 @@ If you're developing new unit tests for a project and you don't want to run all 
 
 There is a step called "Execute Unit Tests" which can execute all defined unit tests of a certain type.  The output of the step can be stored in any format or location with regular PDI steps.  Execute the transformation through Pan, in a job or a scheduler.  You can execute Pan from Jenkins as well. 
 
-## Setup and usage
+## Setup
+
+Compile this project by running "ant".  The resulting jar file will be in the dist/ folder.
+Copy the jar file found in the releases or from the dist/ folder to the plugins/ folder of your PDI distribution.
+This plugin has no additional dependencies and should run fine on any version of PDI since 5.4.
+
+## Usage
 
 * Create a new database connection to store dataset groups in and share it. (right click on connection) Alternatively, create a new database connection in a repository. (automatically shared)
 * Create a new dataset group which uses the database connection.
@@ -64,5 +70,7 @@ There is a step called "Execute Unit Tests" which can execute all defined unit t
 * Load a transformation
 * Create one or more unit tests, mark input and golden data sets and define tweaks, all with the step right click menu.
 
-  
+## Metastore
+
+Data set and their groups as well as the unit tests are stored in the metastore, in folder ~/.pentaho/.metastore or in a repository if you're connected. Click in the left hand side tree and hit CTFL-F5 to see a "golden egg" metastore browser. 
 
