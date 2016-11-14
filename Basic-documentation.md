@@ -46,6 +46,9 @@ These operations take place on a copy of the transformation, in memory only unle
 
 After execution, step output is validated against golden data and logged.  In case of errors in the test, a dialog will pop up when running in Spoon.
 
+![popup dialog](https://pbs.twimg.com/media/CxKkUcsXEAEK__Q.jpg:small)
+[Popup dialog example](https://pbs.twimg.com/media/CxKkUcsXEAEK__Q.jpg:large)
+
 ## Why can we specify different types of unit tests?
 
 Sometimes a developer is just developing something new or trying out a new prototype.  It's convenient to be able to use input data sets and tweaks.
