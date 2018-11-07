@@ -61,9 +61,9 @@ There is a step called "Execute Unit Tests" which can execute all defined unit t
 
 ## Setup
 
-Compile this project by running "ant".  The resulting jar file will be in the dist/ folder.
-Copy the jar file found in the releases or from the dist/ folder to the plugins/ folder of your PDI distribution.
-This plugin has no additional dependencies and should run fine on any version of PDI since 5.4.
+Compile this project by running "mvn".  The resulting jar file will be in the target/ folder.
+Copy the jar file found in the releases or from the target/ folder to the plugins/ folder of your PDI distribution.
+This plugin has no additional dependencies and should run fine on any fairly recent version of PDI (probably since 5.4 but it's untested)
 
 ## Usage
 
@@ -76,4 +76,6 @@ This plugin has no additional dependencies and should run fine on any version of
 ## Metastore
 
 Data set and their groups as well as the unit tests are stored in the metastore, in folder ~/.pentaho/.metastore or in a repository if you're connected. Click in the left hand side tree and hit CTFL-F5 to see a "golden egg" metastore browser. 
+
+If you want to store relative references to transformations in the *Kettle Transformation Unit Test* metastore elements, make sure to specify a base path in each individual unit test or set the environment variable *UNIT_TESTS_BASE_PATH* prior to editing and executing any tests.
 
