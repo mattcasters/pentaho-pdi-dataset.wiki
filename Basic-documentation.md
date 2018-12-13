@@ -89,5 +89,5 @@ Typically you also configure ```PENTAHO_METASTORE_FOLDER``` and ```UNIT_TESTS_BA
 
 Data set and their groups as well as the unit tests are stored in the metastore, in folder ~/.pentaho/.metastore or in a repository if you're connected. Click in the left hand side tree and hit CTFL-F5 to see a "golden egg" metastore browser. 
 
-If you want to store relative references to transformations in the *Kettle Transformation Unit Test* metastore elements, make sure to specify a base path in each individual unit test or set the environment variable *UNIT_TESTS_BASE_PATH* prior to editing and executing any tests.
+If you want to store relative references to transformations in the ```Kettle Transformation Unit Test``` metastore elements, make sure to specify a base path in each individual unit test or set the environment variable ```UNIT_TESTS_BASE_PATH``` prior to editing and executing any tests.
 
