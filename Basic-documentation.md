@@ -63,12 +63,24 @@ There is a step called "Execute Unit Tests" which can execute all defined unit t
 
 Compile this project by running "mvn".  The resulting jar file will be in the target/ folder.
 Copy the jar file found in the releases or from the target/ folder to the plugins/ folder of your PDI distribution.
-This plugin has no additional dependencies and should run fine on any fairly recent version of PDI (probably since 5.4 but it's untested)
+This plugin has no additional dependencies and should run fine on any fairly recent version of PDI (7 or higher recommended)
 
 ## Usage
 
+### Data sets in CSV files
+
+You can skip anything database related mentioned here.  Simply create a Data Set Group with a type set to CSV.
+There you can specify the base folder where the data sets will be stored OR you can set environment variable: ```DATASETS_BASE_PATH```
+
+Typically you also configure ```PENTAHO_METASTORE_FOLDER``` and ```UNIT_TESTS_BASE_PATH``` to point to the same git project so you can check everything into version control.
+
+### Data sets in a database
+
 * Create a new database connection to store dataset groups in and share it. (right click on connection) Alternatively, create a new database connection in a repository. (automatically shared)
 * Create a new dataset group which uses the database connection.
+
+### Datasets 
+
 * Create one or more datasets.  Please note that the "Unit test" step right click menu has options for automatic creation and population of data set based on step output.
 * Load a transformation
 * Create one or more unit tests, mark input and golden data sets and define tweaks, all with the step right click menu.
