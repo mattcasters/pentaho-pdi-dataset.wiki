@@ -24,6 +24,7 @@ By allowing the replacement of regular input data with data set we can speed up 
 * Transformations without design time input: mappings, Map/Reduce, single threader, ...
 * When input data doesn't exist yet, is in development, or where there is no direct access to the source system
 * When it takes a long time to get to input data, long running queries, ...
+Please note that you can flag a unit test to be opened and selected automatically when a transformation is loaded in Spoon.
 
 ## What are the main components of a unit test?
 
